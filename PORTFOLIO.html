@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #eaf6ff, #ffffff);
+            color: #12324a;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: 30px auto;
+        }
+
+        header {
+            background: linear-gradient(90deg, #1e88e5, #42a5f5);
+            color: white;
+            padding: 30px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 8px 20px rgba(30, 136, 229, 0.2);
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin: 20px 0;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #1565c0;
+            font-weight: bold;
+            background: white;
+            padding: 10px 16px;
+            border-radius: 999px;
+            box-shadow: 0 3px 8px rgba(21, 101, 192, 0.15);
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            margin: 20px 0;
+            border-radius: 18px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+            border-left: 6px solid #1e88e5;
+        }
+
+        .card h2 {
+            margin-top: 0;
+            color: #1565c0;
+        }
+
+        ul, ol {
+            line-height: 1.8;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #4f6b7a;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Jayakumar J</h1>
+            <p>Welcome to my colorful portfolio page</p>
+        </header>
+
+        <nav>
+            <a href="#info">Personal Info</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+        </nav>
+
+        <div class="card" id="info">
+            <h2>Personal Information</h2>
+            <ol>
+                <li>Name: Jayakumar J</li>
+                <li>Contact: XXXXXXXXX</li>
+                <li>Email: XXXXXXX@gmail.com</li>
+            </ol>
+        </div>
+
+        <div class="card" id="education">
+            <h2>Education</h2>
+            <ol>
+                <li>BSc Software Systems</li>
+                <li>SKASC</li>
+                <li>Coimbatore</li>
+            </ol>
+        </div>
+
+        <div class="card" id="skills">
+            <h2>Skills</h2>
+            <ul>
+                <li>Frontend Development</li>
+                <li>Python</li>
+                <li>SQL</li>
+                <li>Java</li>
+            </ul>
+        </div>
+
+        <footer>
+            “Creative, focused, and ready to grow with technology.”
+        </footer>
+    </div>
+</body>
+</html>
